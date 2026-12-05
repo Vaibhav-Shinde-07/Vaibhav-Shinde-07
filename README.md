@@ -120,7 +120,7 @@ I believe in continuous learning through hands-on labs, practical security asses
 
 ## 🛡️ Cybersecurity Platforms & Hands-on Labs
 
-I continuously improve my cybersecurity skills through hands-on labs, practical security challenges, and web application penetration testing.
+I continuously improve my cybersecurity skills through hands-on labs, practical security challenges and web application penetration testing.
 
 
 
