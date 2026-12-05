@@ -130,7 +130,7 @@ I continuously improve my cybersecurity skills through hands-on labs, practical 
     <img src="https://img.shields.io/badge/TRYHACKME-CLICK%20HERE%20TO%20VISIT-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
   </a>
   <a href="https://portswigger.net/web-security">
-    <img src="https://img.shields.io/badge/PORTSWIGGER-WEB%20SECURITY-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" />
+    <img src="https://img.shields.io/badge/PORTSWIGGER-CLICK%20HERE%20TO%20VISIT?style=for-the-badge&logo=portswigger&logoColor=white" />
   </a>
 </p>
 
