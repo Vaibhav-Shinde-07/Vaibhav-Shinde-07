@@ -118,6 +118,30 @@ I believe in continuous learning through hands-on labs, practical security asses
 ---
 
 
+## 🛡️ Cybersecurity Platforms & Hands-on Labs
+
+I continuously improve my cybersecurity skills through hands-on labs, practical security challenges, and web application penetration testing.
+
+| Platform | Focus Area | Profile / Platform |
+|---|---|---|
+| Hack The Box | Penetration Testing & Red Teaming | [Visit Profile](YOUR_HTB_PROFILE_URL) |
+| TryHackMe | Cybersecurity Labs & SOC | [Visit Profile](YOUR_THM_PROFILE_URL) |
+| PortSwigger Academy | Web Application Security & VAPT | [Web Security Academy](https://portswigger.net/web-security) |
+
+<p align="center">
+  <a href="YOUR_HTB_PROFILE_URL">
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  </a>
+  <a href="YOUR_THM_PROFILE_URL">
+    <img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  </a>
+  <a href="https://portswigger.net/web-security">
+    <img src="https://img.shields.io/badge/PortSwigger-Web%20Security-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" />
+  </a>
+</p>
+
+
+
 ## 🤝 Connect With Me
 
 <div align="center">
