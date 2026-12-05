@@ -129,8 +129,8 @@ I continuously improve my cybersecurity skills through hands-on labs, practical 
 </p>
 
 <p align="center">
-  <a href="YOUR_HTB_PROFILE_URL"><img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" /></a>
-  <a href="YOUR_TRYHACKME_PROFILE_URL"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
+  <a href="https://profile.hackthebox.com/profile/01a20c90-1571-708b-a8b1-28ec784bcf11?utm_medium=copy_url"><img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" /></a>
+  <a href="https://tryhackme.com/p/vaibhaviam7123?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=15d7009a2423&utm_source=copy&share_date=2026-12-05&sharerId=6ae837d1b912ab001a957228"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
   <a href="https://github.com/Vaibhav-Shinde-07/Cybersecurity-Portfolio/blob/main/screenshots/portswigger-progress.png"><img src="https://img.shields.io/badge/PORTSWIGGER-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" /></a>
 </p>
 
