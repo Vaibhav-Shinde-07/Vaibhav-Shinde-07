@@ -125,7 +125,7 @@ I continuously improve my cybersecurity skills through hands-on labs, practical 
 
 
 <p align="center">
-  <strong>👇 CLICK BELOW TO VISIT 👇</strong>
+  <strong>👇 CLICK BELOW TO VISIT MY PROFILE 👇</strong>
 </p>
 
 <p align="center">
