@@ -123,13 +123,17 @@ I believe in continuous learning through hands-on labs, practical security asses
 I continuously improve my cybersecurity skills through hands-on labs, practical security challenges, and web application penetration testing.
 
 
-<p align="center">Click below to visit:</p>
 
 <p align="center">
-  <a href="YOUR_HTB_PROFILE_URL"><img src="https://img.shields.io/badge/HACK%20THE%20BOX-CLICK%20HERE%20TO%20VISIT-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" /></a>
-  <a href="YOUR_TRYHACKME_PROFILE_URL"><img src="https://img.shields.io/badge/TRYHACKME-CLICK%20HERE%20TO%20VISIT-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
-  <a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PORTSWIGGER-CLICK%20HERE%20TO%20VISIT-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" /></a>
+  <strong>👇 CLICK BELOW TO VISIT 👇</strong>
 </p>
+
+<p align="center">
+  <a href="YOUR_HTB_PROFILE_URL"><img src="https://img.shields.io/badge/HACK%20THE%20BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" /></a>
+  <a href="YOUR_TRYHACKME_PROFILE_URL"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
+  <a href="https://portswigger.net/web-security"><img src="https://img.shields.io/badge/PORTSWIGGER-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" /></a>
+</p>
+
 
 
 
